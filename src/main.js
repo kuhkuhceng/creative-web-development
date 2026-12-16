@@ -1,8 +1,6 @@
 import './style.css';
+import { Navbar } from './components/navbar.js'
 
-const app = document.querySelector('#app');
-
-app.innerHTML = `
-  <h1>Creative Web Development</h1>
-  <p>Our creative journey begins here.</p>
-`;
+document.querySelector('#app').innerHTML = `
+  ${Navbar()}
+`
